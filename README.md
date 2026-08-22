@@ -42,7 +42,8 @@
 
 | 🚀 Project | 🧠 Stack | 💡 Key Features | 🌍 Live Demo |
 |------------|----------|----------------|--------------|
-| **🧑🏻‍💼 [InterviewX](https://interviewx-sooty.vercel.app/)** | Next.js, Express, Supabase, React.js, Whisper API, | Recruiting AI in place of HR's | ✅ Live |
+| **🧑🏻‍💼 [InterviewX](https://interviewx-sooty.vercel.app/)** | Next.js, Express, Supabase, React.js, Whisper API | Recruiting AI in place of HR's | ✅ Live |
+| **🧑 [Orion v2](https://orion-v2-liart.vercel.app/)** | Pipeline, Agent Orchestrator, Open Router, Monaco |  multi-agent orchestration console. | ✅ Live |
 | **🤖 [Neura-Twin](https://neura-twin-2-0.vercel.app/)** | Next.js, Node, MongoDB, ElevenLabs | Personal AI with personality analysis | ✅ Live |
 | **🌍 [Edunex-Global](https://www.edunexglobal.com/)** | React, Node, GMAIL SERVICES | International Education consulting firm | ✅ Live |
 | **🚆 [Locofy](https://train-guard.vercel.app/)** | Next.js, Express, MongoDB | Real-time GPS tracking + face ticketing | ✅ Live |
