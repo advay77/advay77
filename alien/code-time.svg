@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160">
+<style>
+.rays line{stroke:#39FF14;stroke-width:6;stroke-opacity:.18}
+.rays{animation:spin 10s linear infinite;transform-origin:400px 80px}
+.burst{fill:#39FF14;animation:bu 3s ease-out infinite;transform-origin:400px 80px}
+.t{font:900 44px 'Orbitron','Fira Code',monospace;fill:#fff;stroke:#39FF14;stroke-width:2;letter-spacing:4px;animation:pop 3s ease-out infinite;transform-origin:400px 80px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bu{0%{opacity:.9;transform:scale(0)}40%{opacity:0;transform:scale(12)}100%{opacity:0}}
+@keyframes pop{0%,10%{opacity:0;transform:scale(.3)}22%{opacity:1;transform:scale(1.15)}30%,85%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+</style>
+<rect width="800" height="160" rx="14" fill="#0A0F0A"/>
+<g class="rays"><line x1="400" y1="80" x2="900" y2="80"/><line x1="400" y1="80" x2="883" y2="209"/><line x1="400" y1="80" x2="833" y2="330"/><line x1="400" y1="80" x2="754" y2="434"/><line x1="400" y1="80" x2="650" y2="513"/><line x1="400" y1="80" x2="529" y2="563"/><line x1="400" y1="80" x2="400" y2="580"/><line x1="400" y1="80" x2="271" y2="563"/><line x1="400" y1="80" x2="150" y2="513"/><line x1="400" y1="80" x2="46" y2="434"/><line x1="400" y1="80" x2="-33" y2="330"/><line x1="400" y1="80" x2="-83" y2="209"/><line x1="400" y1="80" x2="-100" y2="80"/><line x1="400" y1="80" x2="-83" y2="-49"/><line x1="400" y1="80" x2="-33" y2="-170"/><line x1="400" y1="80" x2="46" y2="-274"/><line x1="400" y1="80" x2="150" y2="-353"/><line x1="400" y1="80" x2="271" y2="-403"/><line x1="400" y1="80" x2="400" y2="-420"/><line x1="400" y1="80" x2="529" y2="-403"/><line x1="400" y1="80" x2="650" y2="-353"/><line x1="400" y1="80" x2="754" y2="-274"/><line x1="400" y1="80" x2="833" y2="-170"/><line x1="400" y1="80" x2="883" y2="-49"/></g>
+<circle class="burst" cx="400" cy="80" r="20"/>
+<text x="400" y="96" text-anchor="middle" class="t">IT'S CODE TIME!</text>
+</svg>

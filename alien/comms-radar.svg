@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120">
+<style>
+.sweep{animation:spin 3s linear infinite;transform-origin:70px 60px}
+.blip{fill:#39FF14;opacity:0;animation:bp 3s infinite}
+.w{fill:none;stroke:#39FF14;stroke-width:2;animation:wave 2s ease-out infinite;transform-box:fill-box;transform-origin:left center}
+.t{font:700 20px 'Orbitron','Fira Code',monospace;fill:#fff;letter-spacing:3px}
+.s{font:400 13px 'Fira Code',monospace;fill:#7CFC7C}
+.eq rect{fill:#39FF14;transform-box:fill-box;transform-origin:bottom;animation:eq .8s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bp{0%,30%{opacity:0}35%{opacity:1}70%,100%{opacity:0}}
+@keyframes eq{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+</style>
+<defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#39FF14" stop-opacity="0"/><stop offset="1" stop-color="#39FF14" stop-opacity=".6"/></linearGradient></defs>
+<rect width="800" height="120" rx="14" fill="#0A0F0A"/>
+<circle cx="70" cy="60" r="45" fill="none" stroke="#39FF14" stroke-opacity=".4"/><circle cx="70" cy="60" r="28" fill="none" stroke="#39FF14" stroke-opacity=".3"/><circle cx="70" cy="60" r="12" fill="none" stroke="#39FF14" stroke-opacity=".3"/>
+<path class="sweep" d="M70,60 L115,60 A45,45 0 0,0 102,28 Z" fill="url(#sw)"/>
+<circle class="blip" cx="92" cy="40" r="4"/><circle class="blip" style="animation-delay:1.2s" cx="50" cy="80" r="4"/><circle class="blip" style="animation-delay:2s" cx="45" cy="38" r="3"/>
+<text x="140" y="52" class="t">INCOMING TRANSMISSION</text>
+<text x="140" y="80" class="s">&gt; open channel: LinkedIn · Instagram · X · LeetCode · Portfolio</text>
+<g class="eq"><rect x="640" y="30" width="7" height="60" rx="2" style="animation-delay:0.00s"/><rect x="652" y="30" width="7" height="60" rx="2" style="animation-delay:0.13s"/><rect x="664" y="30" width="7" height="60" rx="2" style="animation-delay:0.26s"/><rect x="676" y="30" width="7" height="60" rx="2" style="animation-delay:0.39s"/><rect x="688" y="30" width="7" height="60" rx="2" style="animation-delay:0.52s"/><rect x="700" y="30" width="7" height="60" rx="2" style="animation-delay:0.65s"/><rect x="712" y="30" width="7" height="60" rx="2" style="animation-delay:0.78s"/><rect x="724" y="30" width="7" height="60" rx="2" style="animation-delay:0.11s"/><rect x="736" y="30" width="7" height="60" rx="2" style="animation-delay:0.24s"/><rect x="748" y="30" width="7" height="60" rx="2" style="animation-delay:0.37s"/><rect x="760" y="30" width="7" height="60" rx="2" style="animation-delay:0.50s"/><rect x="772" y="30" width="7" height="60" rx="2" style="animation-delay:0.63s"/></g>
+</svg>

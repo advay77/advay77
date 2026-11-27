@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="30" viewBox="0 0 800 30">
+<style>
+.base{stroke:#39FF14;stroke-opacity:.25;stroke-width:2}
+.zap{fill:none;stroke:#39FF14;stroke-width:2.5;stroke-dasharray:120 680;animation:z 2.5s linear infinite;filter:drop-shadow(0 0 4px #39FF14)}
+.n{fill:#39FF14;animation:b 1.2s ease-in-out infinite alternate}
+@keyframes z{from{stroke-dashoffset:800}to{stroke-dashoffset:0}}
+@keyframes b{from{opacity:.3}to{opacity:1}}
+</style>
+<line class="base" x1="0" y1="15" x2="800" y2="15"/>
+<path class="zap" d="M0,15 L60,15 L70,5 L80,25 L90,15 L200,15 L210,4 L222,26 L232,15 L400,15 L410,5 L420,25 L430,15 L580,15 L590,4 L602,26 L612,15 L800,15"/>
+<circle class="n" cx="400" cy="15" r="6"/><circle class="n" cx="20" cy="15" r="4"/><circle class="n" cx="780" cy="15" r="4"/>
+</svg>
