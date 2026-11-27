@@ -1,42 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280">
 <style>
-.card{opacity:0;animation:c 12s infinite}
-.nm{font:900 24px 'Orbitron','Fira Code',monospace;fill:#fff;letter-spacing:4px}
+.hd{opacity:0;animation:c 12s infinite}
+.lb{opacity:0;animation:l 12s infinite}
+@keyframes l{0%{opacity:0;transform:translateY(8px)}2.5%,14%{opacity:1;transform:translateY(0)}16.6%,100%{opacity:0;transform:translateY(-8px)}}
+.hd{transform-origin:400px 100px}
+@keyframes c{0%{opacity:0;transform:scale(.4) rotate(-40deg)}2.5%,14%{opacity:1;transform:scale(1) rotate(0)}16.6%,100%{opacity:0;transform:scale(.4) rotate(40deg)}}
+.nm{font:900 24px 'Orbitron','Fira Code',monospace;fill:#fff;letter-spacing:5px}
 .sk{font:400 14px 'Fira Code',monospace;fill:#7CFC7C}
 .pip{fill:#1d3a1d;animation:p 12s infinite}
-.dial{animation:spin 12s steps(6) infinite;transform-origin:400px 95px}
-.hl{font:700 14px 'Orbitron','Fira Code',monospace;fill:#39FF14;letter-spacing:3px}
+@keyframes p{0%,16%{fill:#39FF14}16.7%,100%{fill:#1d3a1d}}
+.mini{opacity:.35;animation:m 12s infinite}
+@keyframes m{0%,16%{opacity:1}16.7%,100%{opacity:.35}}
+.ring{animation:spin 12s steps(6) infinite;transform-origin:400px 100px}
+.ring2{animation:spin 8s linear infinite reverse;transform-origin:400px 100px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hl{font:700 13px 'Orbitron','Fira Code',monospace;fill:#39FF14;letter-spacing:3px}
 .arrow{fill:#39FF14;animation:ar 1s ease-in-out infinite alternate}
 .arrow.r{animation-direction:alternate-reverse}
-@keyframes c{0%{opacity:0;transform:translateX(80px)}2%,14%{opacity:1;transform:translateX(0)}16.6%,100%{opacity:0;transform:translateX(-80px)}}
-@keyframes p{0%,16%{fill:#39FF14}16.7%,100%{fill:#1d3a1d}}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes ar{from{opacity:.3}to{opacity:1}}
+@keyframes ar{from{opacity:.25}to{opacity:1}}
+.glow{animation:gl 2s ease-in-out infinite alternate}
+@keyframes gl{from{filter:drop-shadow(0 0 2px #39FF14)}to{filter:drop-shadow(0 0 12px #39FF14)}}
 </style>
-<rect width="800" height="230" rx="16" fill="#0A0F0A"/>
-<circle cx="400" cy="95" r="62" fill="#0f1f0f" stroke="#39FF14" stroke-width="2"/>
-<circle class="dial" cx="400" cy="95" r="72" fill="none" stroke="#39FF14" stroke-width="4" stroke-dasharray="30 15"/>
-<g class="card" style="animation-delay:0s">
-<g transform="translate(400,95) scale(1.5)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-26 C10,-14 18,-20 16,-4 C22,4 16,22 0,24 C-16,22 -22,4 -16,-4 C-18,-20 -10,-14 0,-26Z"/><ellipse cx="-6" cy="2" rx="4" ry="6" fill="#050A05"/><ellipse cx="6" cy="2" rx="4" ry="6" fill="#050A05"/></g></g>
-<text x="400" y="165" text-anchor="middle" class="nm">REACTRON</text>
-<text x="400" y="188" text-anchor="middle" class="sk">React · Next.js</text></g><g class="card" style="animation-delay:2s">
-<g transform="translate(400,95) scale(1.5)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M-18,-20 Q0,-30 18,-20 L22,6 Q0,26 -22,6Z"/><path d="M-14,-6 L-2,-2 L-14,4Z M14,-6 L2,-2 L14,4Z" fill="#050A05"/><path d="M-26,-14 L-40,-18 M-26,-4 L-44,-4 M-26,6 L-40,10" stroke-width="3"/></g></g>
-<text x="400" y="165" text-anchor="middle" class="nm">NODEBLITZ</text>
-<text x="400" y="188" text-anchor="middle" class="sk">Node · Express</text></g><g class="card" style="animation-delay:4s">
-<g transform="translate(400,95) scale(1.5)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-24 C18,-24 24,-6 20,8 C16,22 -16,22 -20,8 C-24,-6 -18,-24 0,-24Z"/><circle cx="0" cy="-4" r="9" fill="#050A05"/><circle cx="0" cy="-4" r="4"/></g></g>
-<text x="400" y="165" text-anchor="middle" class="nm">MONGOMORPH</text>
-<text x="400" y="188" text-anchor="middle" class="sk">MongoDB · Postgres</text></g><g class="card" style="animation-delay:6s">
-<g transform="translate(400,95) scale(1.5)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-28 L14,-10 L10,22 L-10,22 L-14,-10Z M-14,-10 L-24,-22 L-18,0Z M14,-10 L24,-22 L18,0Z"/><path d="M-8,0 L-2,4 M8,0 L2,4" stroke="#050A05" stroke-width="3"/></g></g>
-<text x="400" y="165" text-anchor="middle" class="nm">TAILSHARD</text>
-<text x="400" y="188" text-anchor="middle" class="sk">Tailwind · Figma</text></g><g class="card" style="animation-delay:8s">
-<g transform="translate(400,95) scale(1.5)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><ellipse cx="0" cy="2" rx="16" ry="20"/><circle cx="-8" cy="-6" r="6" fill="#050A05"/><circle cx="8" cy="-6" r="6" fill="#050A05"/><path d="M-6,-20 Q-14,-34 -22,-30 M6,-20 Q14,-34 22,-30" stroke-width="3"/></g></g>
-<text x="400" y="165" text-anchor="middle" class="nm">CLOUDWING</text>
-<text x="400" y="188" text-anchor="middle" class="sk">AWS · Vercel</text></g><g class="card" style="animation-delay:10s">
-<g transform="translate(400,95) scale(1.5)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><rect x="-20" y="-18" width="40" height="38" rx="12"/><circle cx="-9" cy="-4" r="4" fill="#050A05"/><circle cx="9" cy="-4" r="4" fill="#050A05"/><circle cx="-9" cy="8" r="3" fill="#050A05"/><circle cx="9" cy="8" r="3" fill="#050A05"/><path d="M-26,-6 L-20,-2 M26,-6 L20,-2" stroke-width="4"/></g></g>
-<text x="400" y="165" text-anchor="middle" class="nm">FIREBRUTE</text>
-<text x="400" y="188" text-anchor="middle" class="sk">Firebase · GitHub</text></g>
-<path class="arrow" d="M250,95 l20,-18 v36z"/><path class="arrow r" d="M550,95 l-20,-18 v36z"/>
-<text x="30" y="36" class="hl">◉ SELECT ALIEN FORM</text>
-<text x="770" y="36" text-anchor="end" class="hl">TECH ARSENAL</text>
-<circle class="pip" style="animation-delay:0s" cx="350" cy="215" r="5"/><circle class="pip" style="animation-delay:2s" cx="370" cy="215" r="5"/><circle class="pip" style="animation-delay:4s" cx="390" cy="215" r="5"/><circle class="pip" style="animation-delay:6s" cx="410" cy="215" r="5"/><circle class="pip" style="animation-delay:8s" cx="430" cy="215" r="5"/><circle class="pip" style="animation-delay:10s" cx="450" cy="215" r="5"/>
+<defs><clipPath id="clip"><circle cx="400" cy="100" r="56"/></clipPath></defs>
+<rect width="800" height="280" rx="16" fill="#0A0F0A"/>
+<text x="24" y="32" class="hl">◉ SELECT ALIEN FORM</text>
+<text x="776" y="32" text-anchor="end" class="hl">TECH ARSENAL</text>
+<g class="mini" style="animation-delay:0s"><circle cx="90" cy="80" r="18" fill="#0f1f0f" stroke="#39FF14" stroke-opacity=".5"/><g transform="translate(90,80) scale(.42)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-26 C10,-14 18,-20 16,-4 C22,4 16,22 0,24 C-16,22 -22,4 -16,-4 C-18,-20 -10,-14 0,-26Z"/><ellipse cx="-6" cy="2" rx="4" ry="6" fill="#050A05"/><ellipse cx="6" cy="2" rx="4" ry="6" fill="#050A05"/></g></g></g><g class="mini" style="animation-delay:2s"><circle cx="90" cy="125" r="18" fill="#0f1f0f" stroke="#39FF14" stroke-opacity=".5"/><g transform="translate(90,125) scale(.42)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M-18,-20 Q0,-30 18,-20 L22,6 Q0,26 -22,6Z"/><path d="M-14,-6 L-2,-2 L-14,4Z M14,-6 L2,-2 L14,4Z" fill="#050A05"/><path d="M-26,-14 L-40,-18 M-26,-4 L-44,-4 M-26,6 L-40,10" stroke-width="3"/></g></g></g><g class="mini" style="animation-delay:4s"><circle cx="90" cy="170" r="18" fill="#0f1f0f" stroke="#39FF14" stroke-opacity=".5"/><g transform="translate(90,170) scale(.42)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-24 C18,-24 24,-6 20,8 C16,22 -16,22 -20,8 C-24,-6 -18,-24 0,-24Z"/><circle cx="0" cy="-4" r="9" fill="#050A05"/><circle cx="0" cy="-4" r="4"/></g></g></g><g class="mini" style="animation-delay:6s"><circle cx="710" cy="80" r="18" fill="#0f1f0f" stroke="#39FF14" stroke-opacity=".5"/><g transform="translate(710,80) scale(.42)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-28 L14,-10 L10,22 L-10,22 L-14,-10Z M-14,-10 L-24,-22 L-18,0Z M14,-10 L24,-22 L18,0Z"/><path d="M-8,0 L-2,4 M8,0 L2,4" stroke="#050A05" stroke-width="3"/></g></g></g><g class="mini" style="animation-delay:8s"><circle cx="710" cy="125" r="18" fill="#0f1f0f" stroke="#39FF14" stroke-opacity=".5"/><g transform="translate(710,125) scale(.42)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><ellipse cx="0" cy="2" rx="16" ry="20"/><circle cx="-8" cy="-6" r="6" fill="#050A05"/><circle cx="8" cy="-6" r="6" fill="#050A05"/><path d="M-6,-20 Q-14,-34 -22,-30 M6,-20 Q14,-34 22,-30" stroke-width="3"/></g></g></g><g class="mini" style="animation-delay:10s"><circle cx="710" cy="170" r="18" fill="#0f1f0f" stroke="#39FF14" stroke-opacity=".5"/><g transform="translate(710,170) scale(.42)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><rect x="-20" y="-18" width="40" height="38" rx="12"/><circle cx="-9" cy="-4" r="4" fill="#050A05"/><circle cx="9" cy="-4" r="4" fill="#050A05"/><circle cx="-9" cy="8" r="3" fill="#050A05"/><circle cx="9" cy="8" r="3" fill="#050A05"/><path d="M-26,-6 L-20,-2 M26,-6 L20,-2" stroke-width="4"/></g></g></g>
+<circle class="ring" cx="400" cy="100" r="84" fill="none" stroke="#39FF14" stroke-width="4" stroke-dasharray="32 12"/>
+<circle class="ring2" cx="400" cy="100" r="72" fill="none" stroke="#39FF14" stroke-opacity=".4" stroke-width="2" stroke-dasharray="4 6"/>
+<circle class="glow" cx="400" cy="100" r="60" fill="#0f1f0f" stroke="#39FF14" stroke-width="2.5"/>
+<g clip-path="url(#clip)"><g class="hd" style="animation-delay:0s"><g transform="translate(400,100) scale(1.05)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-26 C10,-14 18,-20 16,-4 C22,4 16,22 0,24 C-16,22 -22,4 -16,-4 C-18,-20 -10,-14 0,-26Z"/><ellipse cx="-6" cy="2" rx="4" ry="6" fill="#050A05"/><ellipse cx="6" cy="2" rx="4" ry="6" fill="#050A05"/></g></g></g><g class="hd" style="animation-delay:2s"><g transform="translate(408,100) scale(1.05)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M-18,-20 Q0,-30 18,-20 L22,6 Q0,26 -22,6Z"/><path d="M-14,-6 L-2,-2 L-14,4Z M14,-6 L2,-2 L14,4Z" fill="#050A05"/><path d="M-26,-14 L-40,-18 M-26,-4 L-44,-4 M-26,6 L-40,10" stroke-width="3"/></g></g></g><g class="hd" style="animation-delay:4s"><g transform="translate(400,100) scale(1.05)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-24 C18,-24 24,-6 20,8 C16,22 -16,22 -20,8 C-24,-6 -18,-24 0,-24Z"/><circle cx="0" cy="-4" r="9" fill="#050A05"/><circle cx="0" cy="-4" r="4"/></g></g></g><g class="hd" style="animation-delay:6s"><g transform="translate(400,100) scale(1.05)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><path d="M0,-28 L14,-10 L10,22 L-10,22 L-14,-10Z M-14,-10 L-24,-22 L-18,0Z M14,-10 L24,-22 L18,0Z"/><path d="M-8,0 L-2,4 M8,0 L2,4" stroke="#050A05" stroke-width="3"/></g></g></g><g class="hd" style="animation-delay:8s"><g transform="translate(400,100) scale(1.05)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><ellipse cx="0" cy="2" rx="16" ry="20"/><circle cx="-8" cy="-6" r="6" fill="#050A05"/><circle cx="8" cy="-6" r="6" fill="#050A05"/><path d="M-6,-20 Q-14,-34 -22,-30 M6,-20 Q14,-34 22,-30" stroke-width="3"/></g></g></g><g class="hd" style="animation-delay:10s"><g transform="translate(400,100) scale(1.05)"><g fill="#39FF14" stroke="#39FF14" stroke-linecap="round"><rect x="-20" y="-18" width="40" height="38" rx="12"/><circle cx="-9" cy="-4" r="4" fill="#050A05"/><circle cx="9" cy="-4" r="4" fill="#050A05"/><circle cx="-9" cy="8" r="3" fill="#050A05"/><circle cx="9" cy="8" r="3" fill="#050A05"/><path d="M-26,-6 L-20,-2 M26,-6 L20,-2" stroke-width="4"/></g></g></g></g>
+<path class="arrow" d="M270,100 l22,-20 v40z"/><path class="arrow r" d="M530,100 l-22,-20 v40z"/>
+<g class="lb" style="animation-delay:0s"><text x="400" y="208" text-anchor="middle" class="nm">REACTRON</text><text x="400" y="232" text-anchor="middle" class="sk">React · Next.js</text></g><g class="lb" style="animation-delay:2s"><text x="400" y="208" text-anchor="middle" class="nm">NODEBLITZ</text><text x="400" y="232" text-anchor="middle" class="sk">Node · Express</text></g><g class="lb" style="animation-delay:4s"><text x="400" y="208" text-anchor="middle" class="nm">MONGOMORPH</text><text x="400" y="232" text-anchor="middle" class="sk">MongoDB · Postgres</text></g><g class="lb" style="animation-delay:6s"><text x="400" y="208" text-anchor="middle" class="nm">TAILSHARD</text><text x="400" y="232" text-anchor="middle" class="sk">Tailwind · Figma</text></g><g class="lb" style="animation-delay:8s"><text x="400" y="208" text-anchor="middle" class="nm">CLOUDWING</text><text x="400" y="232" text-anchor="middle" class="sk">AWS · Vercel</text></g><g class="lb" style="animation-delay:10s"><text x="400" y="208" text-anchor="middle" class="nm">FIREBRUTE</text><text x="400" y="232" text-anchor="middle" class="sk">Firebase · GitHub</text></g>
+<circle class="pip" style="animation-delay:0s" cx="345" cy="258" r="5"/><circle class="pip" style="animation-delay:2s" cx="367" cy="258" r="5"/><circle class="pip" style="animation-delay:4s" cx="389" cy="258" r="5"/><circle class="pip" style="animation-delay:6s" cx="411" cy="258" r="5"/><circle class="pip" style="animation-delay:8s" cx="433" cy="258" r="5"/><circle class="pip" style="animation-delay:10s" cx="455" cy="258" r="5"/>
 </svg>

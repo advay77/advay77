@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="270" viewBox="0 0 800 270">
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}
+.row{opacity:0;animation:in 10s infinite}
+@keyframes in{0%{opacity:0;transform:translateX(20px)}4%,88%{opacity:1;transform:translateX(0)}95%,100%{opacity:0}}
+.id{font:700 13px 'Fira Code',monospace;fill:#4CAF50}
+.pn{font:700 15px 'Orbitron','Fira Code',monospace;fill:#fff;letter-spacing:1px}
+.pd{font:400 12px 'Fira Code',monospace;fill:#7CFC7C}
+.on{font:700 10px 'Orbitron','Fira Code',monospace;fill:#39FF14;letter-spacing:1px}
+.led{fill:#39FF14;animation:led 1s ease-in-out infinite alternate}
+@keyframes led{from{opacity:.3}to{opacity:1}}
+.core{animation:pulse 1.4s ease-in-out infinite alternate;transform-origin:150px 150px}
+@keyframes pulse{from{transform:scale(.9)}to{transform:scale(1.1)}}
+.h{font:700 14px 'Orbitron','Fira Code',monospace;fill:#39FF14;letter-spacing:3px}
+.ft{font:400 12px 'Fira Code',monospace;fill:#7CFC7C}
+.cur{animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.scan{fill:#39FF14;opacity:.06;animation:sc 4s linear infinite}
+@keyframes sc{from{transform:translateY(-40px)}to{transform:translateY(270px)}}
+</style>
+<defs><radialGradient id="cg"><stop offset="0" stop-color="#B9FFB0"/><stop offset=".6" stop-color="#39FF14"/><stop offset="1" stop-color="#00C853"/></radialGradient></defs>
+<rect width="800" height="270" rx="16" fill="#0A0F0A"/>
+<text x="24" y="32" class="h">🛸 MISSION CONTROL</text>
+<text x="776" y="32" text-anchor="end" class="h">7 / 7 DEPLOYED</text>
+<line x1="24" y1="42" x2="776" y2="42" stroke="#39FF14" stroke-opacity=".25"/>
+<circle cx="150" cy="150" r="30" fill="none" stroke="#39FF14" stroke-opacity=".15"/><g style="animation:spin 4.0s linear infinite;transform-origin:150px 150px"><circle cx="180" cy="150" r="4" fill="#39FF14" style="filter:drop-shadow(0 0 4px #39FF14)"/></g><circle cx="150" cy="150" r="39" fill="none" stroke="#39FF14" stroke-opacity=".15"/><g style="animation:spin 5.6s linear infinite reverse;transform-origin:150px 150px"><circle cx="189" cy="150" r="4" fill="#39FF14" style="filter:drop-shadow(0 0 4px #39FF14)"/></g><circle cx="150" cy="150" r="48" fill="none" stroke="#39FF14" stroke-opacity=".15"/><g style="animation:spin 7.2s linear infinite;transform-origin:150px 150px"><circle cx="198" cy="150" r="4" fill="#39FF14" style="filter:drop-shadow(0 0 4px #39FF14)"/></g><circle cx="150" cy="150" r="57" fill="none" stroke="#39FF14" stroke-opacity=".15"/><g style="animation:spin 8.8s linear infinite reverse;transform-origin:150px 150px"><circle cx="207" cy="150" r="4" fill="#39FF14" style="filter:drop-shadow(0 0 4px #39FF14)"/></g><circle cx="150" cy="150" r="66" fill="none" stroke="#39FF14" stroke-opacity=".15"/><g style="animation:spin 10.4s linear infinite;transform-origin:150px 150px"><circle cx="216" cy="150" r="4" fill="#39FF14" style="filter:drop-shadow(0 0 4px #39FF14)"/></g><circle cx="150" cy="150" r="75" fill="none" stroke="#39FF14" stroke-opacity=".15"/><g style="animation:spin 12.0s linear infinite reverse;transform-origin:150px 150px"><circle cx="225" cy="150" r="4" fill="#39FF14" style="filter:drop-shadow(0 0 4px #39FF14)"/></g><circle cx="150" cy="150" r="84" fill="none" stroke="#39FF14" stroke-opacity=".15"/><g style="animation:spin 13.6s linear infinite;transform-origin:150px 150px"><circle cx="234" cy="150" r="5" fill="#39FF14" style="filter:drop-shadow(0 0 4px #39FF14)"/></g>
+<g class="core"><circle cx="150" cy="150" r="20" fill="url(#cg)" style="filter:drop-shadow(0 0 10px #39FF14)"/>
+<g transform="translate(150,150) scale(.55)"><g fill="#050A05" stroke="#050A05" stroke-linecap="round"><path d="M0,-26 C10,-14 18,-20 16,-4 C22,4 16,22 0,24 C-16,22 -22,4 -16,-4 C-18,-20 -10,-14 0,-26Z"/><ellipse cx="-6" cy="2" rx="4" ry="6" fill="#050A05"/><ellipse cx="6" cy="2" rx="4" ry="6" fill="#050A05"/></g></g></g>
+<line x1="295" y1="50" x2="295" y2="250" stroke="#39FF14" stroke-opacity=".25"/>
+<g class="row" style="animation-delay:0.0s">
+<text x="320" y="62" class="id">[01]</text>
+<text x="368" y="62" class="pn">InterviewX</text>
+<text x="530" y="62" class="pd">AI Recruiter</text>
+<rect x="690" y="50" width="78" height="17" rx="8" fill="#0E2A0E" stroke="#39FF14" stroke-opacity=".6"/>
+<circle class="led" style="animation-delay:0.0s" cx="702" cy="58.5" r="4"/>
+<text x="712" y="62" class="on">ONLINE</text></g><g class="row" style="animation-delay:0.5s">
+<text x="320" y="90" class="id">[02]</text>
+<text x="368" y="90" class="pn">Orion v2</text>
+<text x="530" y="90" class="pd">Agent Orchestrator</text>
+<rect x="690" y="78" width="78" height="17" rx="8" fill="#0E2A0E" stroke="#39FF14" stroke-opacity=".6"/>
+<circle class="led" style="animation-delay:0.5s" cx="702" cy="86.5" r="4"/>
+<text x="712" y="90" class="on">ONLINE</text></g><g class="row" style="animation-delay:1.0s">
+<text x="320" y="118" class="id">[03]</text>
+<text x="368" y="118" class="pn">Neura-Twin</text>
+<text x="530" y="118" class="pd">Personal AI</text>
+<rect x="690" y="106" width="78" height="17" rx="8" fill="#0E2A0E" stroke="#39FF14" stroke-opacity=".6"/>
+<circle class="led" style="animation-delay:1.0s" cx="702" cy="114.5" r="4"/>
+<text x="712" y="118" class="on">ONLINE</text></g><g class="row" style="animation-delay:1.5s">
+<text x="320" y="146" class="id">[04]</text>
+<text x="368" y="146" class="pn">Edunex-Global</text>
+<text x="530" y="146" class="pd">EdTech Consulting</text>
+<rect x="690" y="134" width="78" height="17" rx="8" fill="#0E2A0E" stroke="#39FF14" stroke-opacity=".6"/>
+<circle class="led" style="animation-delay:1.5s" cx="702" cy="142.5" r="4"/>
+<text x="712" y="146" class="on">ONLINE</text></g><g class="row" style="animation-delay:2.0s">
+<text x="320" y="174" class="id">[05]</text>
+<text x="368" y="174" class="pn">Locofy</text>
+<text x="530" y="174" class="pd">GPS + Face Ticketing</text>
+<rect x="690" y="162" width="78" height="17" rx="8" fill="#0E2A0E" stroke="#39FF14" stroke-opacity=".6"/>
+<circle class="led" style="animation-delay:2.0s" cx="702" cy="170.5" r="4"/>
+<text x="712" y="174" class="on">ONLINE</text></g><g class="row" style="animation-delay:2.5s">
+<text x="320" y="202" class="id">[06]</text>
+<text x="368" y="202" class="pn">Bio-Pay</text>
+<text x="530" y="202" class="pd">Biometric UPI</text>
+<rect x="690" y="190" width="78" height="17" rx="8" fill="#0E2A0E" stroke="#39FF14" stroke-opacity=".6"/>
+<circle class="led" style="animation-delay:2.5s" cx="702" cy="198.5" r="4"/>
+<text x="712" y="202" class="on">ONLINE</text></g><g class="row" style="animation-delay:3.0s">
+<text x="320" y="230" class="id">[07]</text>
+<text x="368" y="230" class="pn">Cursed-Code</text>
+<text x="530" y="230" class="pd">CTF Platform</text>
+<rect x="690" y="218" width="78" height="17" rx="8" fill="#0E2A0E" stroke="#39FF14" stroke-opacity=".6"/>
+<circle class="led" style="animation-delay:3.0s" cx="702" cy="226.5" r="4"/>
+<text x="712" y="230" class="on">ONLINE</text></g>
+<text x="320" y="256" class="ft">&gt; all systems nominal · deployed across the multiverse<tspan class="cur">█</tspan></text>
+<rect class="scan" x="0" y="0" width="800" height="40"/>
+</svg>
