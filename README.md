@@ -10,13 +10,15 @@
   </a>
 </p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/spider-drop.svg" width="100%" alt="Spider dropping in" /></p>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=advay77&label=Spider-Sense%20Visitors&color=E62429&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/advay77?label=Web%20Followers&style=for-the-badge&color=1E3A8A&logo=github" alt="Followers" />
   <img src="https://img.shields.io/badge/Status-Swinging%20Through%20Code-E62429?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Status" />
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/web-divider.svg" width="100%" alt="web divider" />
 
 ## 🕷️ Origin Story — About Me
 
@@ -42,6 +44,8 @@
 </td>
 <td width="40%" valign="top" align="center">
 
+<img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/web-spin.svg" width="180" alt="Spinning web" />
+
 ### 🕸️ Spider-Stats
 
 | ⚡ Power | 📈 Level |
@@ -55,9 +59,11 @@
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/web-divider.svg" width="100%" alt="web divider" />
 
 ## 🌐 Web of Connections — Connect With Me
+
+<p align="center"><img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/web-network.svg" width="100%" alt="" /></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/advay-anand-a89024277" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" /></a>
@@ -72,9 +78,11 @@
   <a href="https://leetcode.com/u/Advay87/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-E62429?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/web-divider.svg" width="100%" alt="web divider" />
 
 ## 🦸 Suit Upgrades — Tech Stack
+
+<p align="center"><img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/suit-up.svg" width="100%" alt="" /></p>
 
 <p align="center">
   <b>🎨 Frontend</b><br/>
@@ -90,10 +98,12 @@
 </p>
 
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/advay77/advay77/output/spider-snake.svg" alt="Spider snake eating contributions" />
 </div>
 
 ## 🏙️ Missions Completed — Highlight Projects
+
+<p align="center"><img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/city-swing.svg" width="100%" alt="" /></p>
 
 | 🚀 Project | 🧠 Stack | 💡 Key Features | 🌍 Live Demo |
 |------------|----------|-----------------|:------------:|
@@ -107,9 +117,11 @@
 
 > 🧠 See all projects at my [🌐 **Portfolio**](https://portfolio-advay.vercel.app/)
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/web-divider.svg" width="100%" alt="web divider" />
 
 ## 📊 Spider-Sense Analytics — GitHub Stats
+
+<p align="center"><img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/spider-sense.svg" width="100%" alt="" /></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=advay77&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E62429&icon_color=3B82F6&text_color=FFFFFF&ring_color=E62429" width="48%" />
@@ -124,9 +136,40 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=advay77&bg_color=0D1117&color=FFFFFF&line=E62429&point=3B82F6&area=true&area_color=E62429&hide_border=true&custom_title=🕸️%20Web-Slinging%20Activity" width="100%" />
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+<img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/web-divider.svg" width="100%" alt="web divider" />
+
+
+name: Spider Snake 🕷️
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # roz raat 12 baje update
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/spider-snake.svg?color_snake=#E62429&color_dots=#161B22,#0B1F5C,#1E3A8A,#3B82F6,#E62429&color_background=#0D1117
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 ## ⚔️ Philosophy
+
+<p align="center"><img src="https://raw.githubusercontent.com/advay77/advay77/spiderverse-readme/assets/thwip.svg" width="100%" alt="" /></p>
 
 > *“Code like there’s no tomorrow. Debug like you built the Matrix.”*
 >
