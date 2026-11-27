@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="40" viewBox="0 0 800 40">
+<style>
+.c{animation:crawl 8s linear infinite}
+@keyframes crawl{from{transform:translate(-40px,20px) rotate(90deg)}to{transform:translate(840px,20px) rotate(90deg)}}
+</style>
+<path d="M0,20 Q100,8 200,20 T400,20 T600,20 T800,20" stroke="#E62429" stroke-width="2" fill="none"/>
+<path d="M0,20 Q100,32 200,20 T400,20 T600,20 T800,20" stroke="#3B82F6" stroke-width="1.2" fill="none" opacity=".7"/>
+<g class="c"><g transform="scale(.45)"><g class="spider"><g stroke="#E62429" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-6,-4 Q-20,-18 -28,-6"/><path d="M-7,0 Q-24,-6 -32,6"/><path d="M-7,4 Q-22,8 -28,22"/><path d="M-5,7 Q-14,18 -16,30"/><path d="M6,-4 Q20,-18 28,-6"/><path d="M7,0 Q24,-6 32,6"/><path d="M7,4 Q22,8 28,22"/><path d="M5,7 Q14,18 16,30"/></g><ellipse cx="0" cy="6" rx="9" ry="12" fill="#E62429"/><circle cx="0" cy="-8" r="7" fill="#E62429"/><ellipse cx="-3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><ellipse cx="3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><path d="M0,-2 V16 M-6,6 H6 M-5,12 H5" stroke="#0B1F5C" stroke-width="1.5"/></g></g></g>
+</svg>

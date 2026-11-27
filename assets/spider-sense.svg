@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110">
+<style>
+.r{fill:none;stroke-width:2;animation:rip 3s ease-out infinite;transform-origin:400px 55px}
+.r1{stroke:#E62429}.r2{stroke:#3B82F6;animation-delay:1s}.r3{stroke:#E62429;animation-delay:2s}
+.txt{font:700 18px 'Fira Code',monospace;fill:#fff;letter-spacing:3px}
+.blink{animation:bl 1s steps(2) infinite}
+@keyframes rip{from{transform:scale(.3);opacity:1}to{transform:scale(3.5);opacity:0}}
+@keyframes bl{50%{opacity:0}}
+</style>
+<rect width="800" height="110" rx="12" fill="#0D1117"/>
+<circle class="r r1" cx="400" cy="55" r="20"/><circle class="r r2" cx="400" cy="55" r="20"/><circle class="r r3" cx="400" cy="55" r="20"/>
+<g transform="translate(400,55) scale(.9)"><g class="spider"><g stroke="#E62429" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-6,-4 Q-20,-18 -28,-6"/><path d="M-7,0 Q-24,-6 -32,6"/><path d="M-7,4 Q-22,8 -28,22"/><path d="M-5,7 Q-14,18 -16,30"/><path d="M6,-4 Q20,-18 28,-6"/><path d="M7,0 Q24,-6 32,6"/><path d="M7,4 Q22,8 28,22"/><path d="M5,7 Q14,18 16,30"/></g><ellipse cx="0" cy="6" rx="9" ry="12" fill="#E62429"/><circle cx="0" cy="-8" r="7" fill="#E62429"/><ellipse cx="-3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><ellipse cx="3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><path d="M0,-2 V16 M-6,6 H6 M-5,12 H5" stroke="#0B1F5C" stroke-width="1.5"/></g></g>
+<text x="40" y="62" class="txt">SPIDER-SENSE</text>
+<text x="600" y="62" class="txt blink">TINGLING ⚡</text>
+</svg>

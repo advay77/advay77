@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="90" viewBox="0 0 800 90">
+<style>
+.l{stroke:#3B82F6;stroke-width:1.5;opacity:.5}
+.p{fill:#E62429;offset-path:path('M40,45 L220,20 L400,45 L580,20 L760,45');animation:run 4s linear infinite}
+.p2{animation-delay:2s;fill:#3B82F6}
+.n{fill:#0D1117;stroke:#E62429;stroke-width:3;animation:b 2s ease-in-out infinite alternate}
+@keyframes run{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes b{from{stroke:#E62429}to{stroke:#3B82F6}}
+</style>
+<rect width="800" height="90" rx="12" fill="#0D1117"/>
+<path class="l" fill="none" d="M40,45 L220,20 L400,45 L580,20 L760,45 M40,45 L220,70 L400,45 L580,70 L760,45 M220,20 L220,70 M580,20 L580,70"/>
+<circle class="p" r="5"/><circle class="p p2" r="5"/>
+<g><circle class="n" cx="40" cy="45" r="8"/><circle class="n" cx="220" cy="20" r="7"/><circle class="n" cx="220" cy="70" r="7"/><circle class="n" cx="400" cy="45" r="10"/><circle class="n" cx="580" cy="20" r="7"/><circle class="n" cx="580" cy="70" r="7"/><circle class="n" cx="760" cy="45" r="8"/></g>
+</svg>

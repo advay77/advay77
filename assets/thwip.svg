@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120">
+<style>
+.shot{stroke:#cbd5e1;stroke-width:2;stroke-dasharray:640;stroke-dashoffset:640;animation:shoot 3s ease-out infinite}
+.splat{opacity:0;animation:splat 3s ease-out infinite;transform-origin:700px 60px}
+.splat path{stroke:#cbd5e1;stroke-width:1.5;fill:none}
+.thwip{font:900 italic 44px 'Impact','Arial Black',sans-serif;fill:#E62429;stroke:#fff;stroke-width:1.5;opacity:0;animation:pop 3s ease-out infinite;transform-origin:250px 60px}
+@keyframes shoot{0%{stroke-dashoffset:640}30%,100%{stroke-dashoffset:0}}
+@keyframes splat{0%,28%{opacity:0;transform:scale(.2)}38%,85%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@keyframes pop{0%,5%{opacity:0;transform:scale(.4) rotate(-8deg)}15%,80%{opacity:1;transform:scale(1) rotate(-8deg)}100%{opacity:0}}
+</style>
+<rect width="800" height="120" rx="12" fill="#0D1117"/>
+<circle cx="60" cy="60" r="14" fill="#E62429"/><circle cx="60" cy="60" r="6" fill="#0B1F5C"/>
+<line class="shot" x1="74" y1="60" x2="700" y2="60"/>
+<g class="splat"><path d="M700,60 l-30,-30 M700,60 l30,-30 M700,60 l-30,30 M700,60 l30,30 M700,60 h-40 M700,60 h40 M700,60 v-40 M700,60 v40"/><circle cx="700" cy="60" r="14" fill="none" stroke="#cbd5e1"/><circle cx="700" cy="60" r="26" fill="none" stroke="#cbd5e1"/></g>
+<text x="250" y="75" text-anchor="middle" class="thwip">THWIP!</text>
+</svg>

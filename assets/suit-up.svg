@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110">
+<style>
+.txt{font:700 22px 'Fira Code',monospace;fill:#fff}
+.sub{font:400 13px 'Fira Code',monospace;fill:#9CA3AF}
+.bar{fill:#E62429;animation:fill 3s ease-in-out infinite;transform-origin:130px 64px}
+.scan{fill:url(#g);animation:scan 3s linear infinite}
+.sp{animation:pulse 1.2s ease-in-out infinite alternate;transform-origin:70px 55px}
+@keyframes fill{0%{transform:scaleX(0)}70%,100%{transform:scaleX(1)}}
+@keyframes scan{from{transform:translateX(-120px)}to{transform:translateX(820px)}}
+@keyframes pulse{from{transform:scale(.9)}to{transform:scale(1.1)}}
+</style>
+<defs><linearGradient id="g"><stop offset="0" stop-color="#3B82F6" stop-opacity="0"/><stop offset=".5" stop-color="#3B82F6" stop-opacity=".45"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient></defs>
+<rect width="800" height="110" rx="12" fill="#0D1117"/>
+<g class="sp"><g transform="translate(70,55)"><g class="spider"><g stroke="#E62429" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-6,-4 Q-20,-18 -28,-6"/><path d="M-7,0 Q-24,-6 -32,6"/><path d="M-7,4 Q-22,8 -28,22"/><path d="M-5,7 Q-14,18 -16,30"/><path d="M6,-4 Q20,-18 28,-6"/><path d="M7,0 Q24,-6 32,6"/><path d="M7,4 Q22,8 28,22"/><path d="M5,7 Q14,18 16,30"/></g><ellipse cx="0" cy="6" rx="9" ry="12" fill="#E62429"/><circle cx="0" cy="-8" r="7" fill="#E62429"/><ellipse cx="-3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><ellipse cx="3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><path d="M0,-2 V16 M-6,6 H6 M-5,12 H5" stroke="#0B1F5C" stroke-width="1.5"/></g></g></g>
+<text x="130" y="42" class="txt">SUITING UP... loading tech arsenal</text>
+<rect x="130" y="58" width="520" height="12" rx="6" fill="#1E3A8A"/>
+<rect class="bar" x="130" y="58" width="520" height="12" rx="6"/>
+<text x="130" y="92" class="sub">web-shooters: React · Next · Node · Mongo · Postgres · AWS ✔</text>
+<rect class="scan" x="0" y="0" width="120" height="110"/>
+</svg>

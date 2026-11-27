@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170">
+<style>
+.thread{stroke:#cbd5e1;stroke-width:1.5;stroke-dasharray:4 3;animation:drop 4s ease-in-out infinite;transform-origin:top;transform-box:fill-box}
+.s{animation:sdrop 4s ease-in-out infinite}
+.s2{animation:sdrop 4s ease-in-out infinite 2s}
+.t2{animation-delay:2s}
+.txt{font:700 26px 'Fira Code',monospace;fill:#fff;letter-spacing:2px}
+.glow{animation:glow 2s ease-in-out infinite alternate}
+@keyframes drop{0%,100%{transform:scaleY(.15)}50%{transform:scaleY(1)}}
+@keyframes sdrop{0%,100%{transform:translateY(15px)}50%{transform:translateY(100px)}}
+@keyframes glow{from{fill:#E62429}to{fill:#3B82F6}}
+</style>
+<rect width="800" height="170" rx="14" fill="#0D1117"/>
+<line class="thread" x1="90" y1="0" x2="90" y2="100"/>
+<g transform="translate(90,0)"><g class="s"><g class="spider"><g stroke="#E62429" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-6,-4 Q-20,-18 -28,-6"/><path d="M-7,0 Q-24,-6 -32,6"/><path d="M-7,4 Q-22,8 -28,22"/><path d="M-5,7 Q-14,18 -16,30"/><path d="M6,-4 Q20,-18 28,-6"/><path d="M7,0 Q24,-6 32,6"/><path d="M7,4 Q22,8 28,22"/><path d="M5,7 Q14,18 16,30"/></g><ellipse cx="0" cy="6" rx="9" ry="12" fill="#E62429"/><circle cx="0" cy="-8" r="7" fill="#E62429"/><ellipse cx="-3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><ellipse cx="3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><path d="M0,-2 V16 M-6,6 H6 M-5,12 H5" stroke="#0B1F5C" stroke-width="1.5"/></g></g></g>
+<line class="thread t2" x1="710" y1="0" x2="710" y2="100"/>
+<g transform="translate(710,0)"><g class="s2"><g class="spider"><g stroke="#E62429" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-6,-4 Q-20,-18 -28,-6"/><path d="M-7,0 Q-24,-6 -32,6"/><path d="M-7,4 Q-22,8 -28,22"/><path d="M-5,7 Q-14,18 -16,30"/><path d="M6,-4 Q20,-18 28,-6"/><path d="M7,0 Q24,-6 32,6"/><path d="M7,4 Q22,8 28,22"/><path d="M5,7 Q14,18 16,30"/></g><ellipse cx="0" cy="6" rx="9" ry="12" fill="#E62429"/><circle cx="0" cy="-8" r="7" fill="#E62429"/><ellipse cx="-3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><ellipse cx="3" cy="-9" rx="2.2" ry="1.6" fill="#fff"/><path d="M0,-2 V16 M-6,6 H6 M-5,12 H5" stroke="#0B1F5C" stroke-width="1.5"/></g></g></g>
+<text x="400" y="80" text-anchor="middle" class="txt">Your Friendly Neighbourhood</text>
+<text x="400" y="118" text-anchor="middle" class="txt glow">&lt;/ Full Stack Developer &gt;</text>
+</svg>
