@@ -1,10 +1,6 @@
 <!-- ⌚ ALIEN-TECH PROFILE — Advay Anand -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A05,50:1B5E20,100:39FF14&height=200&section=header&text=Advay%20Anand%20⚡%20Psycho%20Coder&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=🟢%20Welcome%20to%20my%20Multiverse%20of%20Code!%20🧠&descSize=18&descAlignY=58" alt="Banner" />
-</p>
-
-<p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+💻;AI+%26+DevOps+Enthusiast+🤖;Freelancer+%7C+Debugger+Hunter+🔥;Hackathon+Finalist+🏆;Open+Source+Contributor+🌍;It's+Code+Time!+⌚" alt="Typing Animation" />
   </a>
@@ -103,7 +99,7 @@
 
 ## 🛸 Mission Log — Highlight Projects
 
-<p align="center"><img src="https://raw.githubusercontent.com/advay77/advay77/alien-theme/alien/mission-holo.svg" width="100%" alt="" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/advay77/advay77/alien-theme/alien/mission-control.svg" width="100%" alt="Mission control" /></p>
 
 | 🚀 Project | 🧠 Stack | 💡 Key Features | 🌍 Live Demo |
 |------------|----------|-----------------|:------------:|
